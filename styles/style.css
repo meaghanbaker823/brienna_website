@@ -93,15 +93,18 @@ img{
 .page_title {
 	color: #ffffff;
 	background-color: var(--darker);
-	margin-top: 2rem;
 	width: 100%;
 	padding-top: 4vmin;
 	padding-bottom: 4vmin;
 	text-align: center;
 	letter-spacing: 0.25rem;
 	font-size: calc(1em + 2vmin);
-	border-bottom: black 6px solid;
+	border-bottom: 6px solid rgba(0, 0, 0, 0.2);
+}
 
+.page_title *{
+	margin: 1vmin 0;
+	
 }
 .subsection_title{
 	color: #ffffff;
@@ -133,7 +136,7 @@ img{
 	background-color: rgba(90, 56, 130, .80);
 	border-radius: 12px;
 	line-height: 2;
-	outline: var(--yellow) 2px dotted;
+	outline: white 2px dotted;
 }
 /* Header */
 header {
@@ -144,11 +147,13 @@ header {
 	backdrop-filter: blur(20px);
 	z-index: 1000;
 	transition: all 0.3s ease;
-	border-bottom: 1px solid rgba(186, 12, 12, 0);
+	border-bottom: 6px solid rgba(0, 0, 0, 0.2);
 }
 .brienna_title{
 	color: #ffffff;
 	text-decoration: none;
+	font-size: xx-large;
+	
 }
 nav h1 {
 	font-size: 1.15rem;
@@ -285,7 +290,7 @@ nav {
 	background-color: rgba(90, 56, 130, .80);
 	border-radius: 12px;
 	line-height: 2;
-	outline: var(--yellow) 5px dotted;
+	outline: white 5px dotted;
 	padding: 5vmin;
 }
 
@@ -303,20 +308,21 @@ nav {
 
 .icon-bar{
 	overflow: hidden;
-	width: 60vw;
+	width: 70vw;
 	margin: 0 auto;
 	justify-content: space-around;
 	display: flex;
 	padding: 2%;
 	margin-top: 3vmax;
 	border-radius: 12px;
-	
+	background-color: var(--lilac);
+	outline: 2px dotted white;
 }
 
 .icon-bar a{
 	color: white;
 	text-decoration: none;
-	font-size: clamp(15px, (1em + 1vw), 40px);
+	font-size: clamp(30px, (1em + 2vw), 50px);
 	cursor: pointer;
 }
 
@@ -629,9 +635,6 @@ form div{
 @media screen and (max-width: 650px){
 	.nav-links{
 		flex-direction: column;
-	}
-	.page_title{
-		margin-top: 65%;
 	}
 
 	.about_me{

@@ -14,13 +14,13 @@ export default function Header() {
             <Link to="/">Home</Link>
           </li>
           <li>
-            <Link to="/off-stage">Off the Stage</Link>
-          </li>
-          <li>
             <Link to="/on-stage">On the Stage</Link>
           </li>
           <li>
             <Link to="/media">Media</Link>
+          </li>
+          <li>
+            <Link to="/off-stage">Off the Stage</Link>
           </li>
           <li>
             <Link to="/contact-me">Contact Me</Link>

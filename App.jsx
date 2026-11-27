@@ -18,8 +18,8 @@ export default function App() {
       <Routes>
         <Route element={<Home />} path="/" />
         <Route element={<OnStage />} path="/on-stage" />
-        <Route element={<OffStage />} path="/off-stage" />
         <Route element={<Media />} path="/media" />
+        <Route element={<OffStage />} path="/off-stage" />
         <Route element={<ContactMe />} path="/contact-me" />
       </Routes>
       <Footer />

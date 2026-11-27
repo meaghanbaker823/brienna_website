@@ -22,8 +22,6 @@ export default function OffStage() {
           space. More text to fill the space. More text to fill the space. More text to fill the
           space. More text to fill the space. More text to fill the space.
         </p>
-        <img alt="Brienna on stage" src="/images/IMG_0537.JPG" />
-        <p>Description for highlight image</p>
       </div>
       <div style={{ background: `linear-gradient(#401257, #210c61)` }}>
         <ResumeButton />

@@ -182,11 +182,14 @@ nav {
 	font-weight: 500;
 	font-size: 0.95rem;
 	text-align: center;
+	transform: scale(0.5);
+	background: rgba(255, 255, 255, 0.07);
 }
 
 .nav-links a:hover {
 	color: var(--light);
 	background: rgba(255, 255, 255, 0.199);
+
 }
 
 .btn {
@@ -367,7 +370,6 @@ nav {
 .entire_stage_post{
 	display: flex;
 	flex-direction: column;
-	max-height: none;
 	width: 100%;
 }
 .stage_post{
@@ -417,6 +419,8 @@ nav {
 	align-self: center;
 	border-radius: 6px;
 	outline: rgba(0, 0, 0, 0.40) solid 7px;
+	max-height: 700px;
+	object-fit: contain;
 }
 
 .hidden{

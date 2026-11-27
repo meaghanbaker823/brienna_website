@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import PropTypes from 'prop-types'; // 1. Import the PropTypes library
 import ImageList from './ImageList';
+import { motion } from 'motion/react';
 
 export default function OnStagePost({ name, role, title_img, hidden_text, imgs }) {
   const [hidden, setHidden] = useState('hidden');
@@ -9,9 +10,18 @@ export default function OnStagePost({ name, role, title_img, hidden_text, imgs }
   const hiddenClassId = `hidden-${name}-c`;
   const hideButtonId = `hidden-${name}-a`;
 
+  const itemVariants = {
+    hidden: { opacity: 0, y: -15 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 1.5, ease: 'easeIn' },
+    },
+  };
+
   if (hidden === 'show') {
     return (
-      <div className="entire_stage_post">
+      <motion.div className="entire_stage_post" variants={itemVariants}>
         <div className="stage_post">
           <div className="stage_text">
             <h1>{name}</h1>
@@ -31,12 +41,12 @@ export default function OnStagePost({ name, role, title_img, hidden_text, imgs }
             View less
           </a>
         </div>
-      </div>
+      </motion.div>
     );
   }
 
   return (
-    <div className="entire_stage_post">
+    <motion.div className="entire_stage_post" variants={itemVariants}>
       <div className="stage_post">
         <div className="stage_text">
           <h1>{name}</h1>
@@ -47,7 +57,7 @@ export default function OnStagePost({ name, role, title_img, hidden_text, imgs }
         </div>
         <img alt={`A photo of the production of ${name}`} src={`/images/${title_img}`} />
       </div>
-    </div>
+    </motion.div>
   );
 }
 

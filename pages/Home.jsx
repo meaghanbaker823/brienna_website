@@ -23,7 +23,7 @@ export default function Home() {
         </div>
 
         <HomeRes />
-        
+
         <AboutMe
           alternate="Brienna Halterman"
           img_src="IMG_0537.JPG"

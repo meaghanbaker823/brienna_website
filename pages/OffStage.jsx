@@ -1,8 +1,16 @@
 import OffStagePost from '../components/OffStagePost';
 import ResumeButton from '../components/ResumeButton';
 import PageHeader from '../components/PageHeader';
+import { motion } from 'motion/react';
 
 export default function OffStage() {
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: { staggerChildren: 1 },
+    },
+  };
   return (
     <div>
       <PageHeader title="Off the Stage" />
@@ -19,7 +27,13 @@ export default function OffStage() {
       </div>
       <div style={{ background: `linear-gradient(#401257, #210c61)` }}>
         <ResumeButton />
-        <section className="on_the_stage_posts">
+        <motion.section
+          className="on_the_stage_posts"
+          initial="hidden"
+          variants={containerVariants}
+          viewport={{ once: true }}
+          whileInView="visible"
+        >
           <OffStagePost
             hidden_text="At Other Internship, Briennna has contriuted a lot, including many social media posts. In her time there, she has created over x social posts. More text to fill space."
             imgs={['IMG_0537.JPG', 'IMG_0538.JPG', 'IMG_0540.JPG', 'IMG_0647.JPG']}
@@ -35,11 +49,18 @@ export default function OffStage() {
             name="Arts Admininstration Intern"
             title_img="IMG_0537.JPG"
           />
+        </motion.section>
 
-          <ResumeButton />
+        <ResumeButton />
 
-          <h1 className="subsection_title">Other Jobs</h1>
-
+        <h1 className="subsection_title">Other Jobs</h1>
+        <motion.section
+          className="on_the_stage_posts"
+          initial="hidden"
+          variants={containerVariants}
+          viewport={{ once: true }}
+          whileInView="visible"
+        >
           <OffStagePost
             hidden_text="As a student ambassador at Western Michigan's Office of Admissions, Brienna guides
                 students around the campus, ensuring that every student prospect feels included and
@@ -54,7 +75,7 @@ export default function OffStage() {
             location="Airway Fun Center"
             name="Food Runner/Barback"
           />
-        </section>
+        </motion.section>
 
         <section id="resume" style={{ padding: '1%' }}>
           <h1 className="subsection_title">Downloadable Resume</h1>

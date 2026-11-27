@@ -1,7 +1,15 @@
 import ResumeButton from '../components/ResumeButton';
 import OnStagePost from '../components/OnStagePost';
 import PageHeader from '../components/PageHeader';
+import { motion } from 'motion/react';
 export default function OnStage() {
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: { staggerChildren: 1 },
+    },
+  };
   return (
     <section style={{ background: 'linear-gradient(#401257, #210c61)' }}>
       <PageHeader title="On the Stage" />
@@ -20,7 +28,13 @@ export default function OnStage() {
       <ResumeButton />
       <h1 className="subsection_title">Theater Productions</h1>
 
-      <section className="on_the_stage_posts">
+      <motion.section
+        className="on_the_stage_posts"
+        initial="hidden"
+        variants={containerVariants}
+        viewport={{ once: true }}
+        whileInView="visible"
+      >
         <OnStagePost
           hidden_text="Brienna performed as Hartley, the ship’s bandleader, performing the songs “Doing the Latest Rag” and “Autumn”. This performance was in collaboration between WMU’s School of Theatre & Dance and the Irving S. Gilmore School of Music; Directed by Jay Berkow, Voice Direction by Wendy Wheeler, and Conducting by Bruce Uchimura.
               To see show summary, click on this link: https://wmich.edu/theatre/titanic "
@@ -79,11 +93,18 @@ export default function OnStage() {
           role="Rosa Lisa Peretti"
           title_img="IMG_0540.JPG"
         />
+      </motion.section>
+      <ResumeButton />
 
-        <ResumeButton />
+      <h1 className="subsection_title">Opera Performances</h1>
 
-        <h1 className="subsection_title">Opera Performances</h1>
-
+      <motion.section
+        className="on_the_stage_posts"
+        initial="hidden"
+        variants={containerVariants}
+        viewport={{ once: true }}
+        whileInView="visible"
+      >
         <OnStagePost
           hidden_text="Die Fledermaus is an operetta written by Johann Staruss. In this hilarious production, Brienna took on the comedic role of Frosch, the jailer, and a chorus member at Western Michigan University; Directed by Emmanuel-Cristian Caraman.
     - Link to summery on WMU https://wmich.edu/music/events/die-fledermaus"
@@ -101,7 +122,7 @@ export default function OnStage() {
           role="Chorus"
           title_img="IMG_0540.JPG"
         />
-      </section>
+      </motion.section>
 
       <section id="resume" style={{ padding: '1%' }}>
         <h1 className="subsection_title">Downloadable Resume</h1>

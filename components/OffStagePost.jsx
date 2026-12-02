@@ -3,7 +3,15 @@ import PropTypes from 'prop-types'; // 1. Import the PropTypes library
 import ImageList from './ImageList';
 import { motion } from 'motion/react';
 
-export default function OffStagePost({ name, location, title_img, hidden_text, imgs }) {
+export default function OffStagePost({
+  name,
+  location,
+  title_img,
+  hidden_text,
+  imgs,
+  start_date,
+  end_date,
+}) {
   const [hidden, setHidden] = useState('hidden');
 
   const showButtonId = `hidden-${name}-b`;
@@ -39,6 +47,9 @@ export default function OffStagePost({ name, location, title_img, hidden_text, i
           {title_img && <img alt="A photo" src={`/images/${title_img}`} />}
         </div>
         <div className="hidden" id={hiddenClassId}>
+          <h6 className="hidden-text">
+            {start_date} - {end_date}
+          </h6>
           <p className="hidden-text">{hidden_text}</p>
           {title_img && <ImageList className="hidden-imgs" imgs={imgs} />}
           <a
@@ -95,4 +106,6 @@ OffStagePost.propTypes = {
   title_img: PropTypes.string,
   hidden_text: PropTypes.string.isRequired,
   imgs: PropTypes.arrayOf(PropTypes.string).isRequired,
+  start_date: PropTypes.string.isRequired,
+  end_date: PropTypes.string.isRequired,
 };

@@ -7,7 +7,7 @@ export default function OnStage() {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: { staggerChildren: 1 },
+      transition: { staggerChildren: 0.8 },
     },
   };
   return (
@@ -36,11 +36,15 @@ export default function OnStage() {
         whileInView="visible"
       >
         <OnStagePost
+          end_date="current"
           hidden_text="Brienna performed as Hartley, the ship’s bandleader, performing the songs “Doing the Latest Rag” and “Autumn”. This performance was in collaboration between WMU’s School of Theatre & Dance and the Irving S. Gilmore School of Music; Directed by Jay Berkow, Voice Direction by Wendy Wheeler, and Conducting by Bruce Uchimura.
-              To see show summary, click on this link: https://wmich.edu/theatre/titanic "
+              "
           imgs={['IMG_0537.JPG', 'IMG_0538.JPG', 'IMG_0540.JPG', 'IMG_0647.JPG']}
+          link="https://wmich.edu/theatre/titanic"
+          link_name="Show Summary"
           name="Titanic"
           role="Hartly"
+          start_date="06/20/22"
           title_img="titanic_1.jpeg"
         />
 
@@ -107,8 +111,10 @@ export default function OnStage() {
       >
         <OnStagePost
           hidden_text="Die Fledermaus is an operetta written by Johann Staruss. In this hilarious production, Brienna took on the comedic role of Frosch, the jailer, and a chorus member at Western Michigan University; Directed by Emmanuel-Cristian Caraman.
-    - Link to summery on WMU https://wmich.edu/music/events/die-fledermaus"
+    "
           imgs={['IMG_0537.JPG', 'IMG_0538.JPG', 'IMG_0540.JPG', 'IMG_0647.JPG']}
+          link="https://wmich.edu/music/events/die-fledermaus"
+          link_name="Show Summary"
           name="Die Fledermaus"
           role="Frosch/Chorus"
           title_img="IMG_0540.JPG"
@@ -116,8 +122,10 @@ export default function OnStage() {
 
         <OnStagePost
           hidden_text="Dido & Aeneas marked Brienna’s first performance at Western Michigan University and first opera performance; Directed by Emmanuel-Cristian Caraman.
-    - Link to summery on WMU https://wmich.edu/music/events/musiceventsdido"
+   "
           imgs={['IMG_0537.JPG', 'IMG_0538.JPG', 'IMG_0540.JPG', 'IMG_0647.JPG']}
+          link="https://wmich.edu/music/events/musiceventsdido"
+          link_name="Show Summary"
           name="Dido & Aeneas performance"
           role="Chorus"
           title_img="IMG_0540.JPG"

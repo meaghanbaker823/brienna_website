@@ -44,7 +44,7 @@ export default function OffStagePost({
               <h4>{location}</h4>
             </div>
           )}
-          {title_img && <img alt="A photo" src={`/images/${title_img}`} />}
+          {title_img && <img alt="A photo" src={`images/${title_img}`} />}
         </div>
         <div className="hidden" id={hiddenClassId}>
           <h6 className="hidden-text">
@@ -93,7 +93,7 @@ export default function OffStagePost({
             </button>
           </div>
         )}
-        {title_img && <img alt="A photo" src={`/images/${title_img}`} />}
+        {title_img && <img alt="A photo" src={`images/${title_img}`} />}
       </div>
     </motion.div>
   );

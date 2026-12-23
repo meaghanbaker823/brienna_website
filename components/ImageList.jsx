@@ -8,7 +8,7 @@ export default function ImageList({ imgs, className = '' }) {
           key={img}
           alt={`Image ${img.split('.')[0]}`}
           className="hidden-img"
-          src={`/images/${img}`}
+          src={`images/${img}`}
         />
       ))}
     </div>

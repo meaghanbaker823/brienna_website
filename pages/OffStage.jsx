@@ -79,7 +79,7 @@ export default function OffStage() {
           <h1 className="subsection_title">Downloadable Resume</h1>
           <img
             alt="Brienna Resume"
-            src="/documents/brienna_halterman_resume.png"
+            src="documents/brienna_halterman_resume.png"
             style={{
               borderRadius: '3%',
               display: 'block',
@@ -91,7 +91,7 @@ export default function OffStage() {
           <a
             className="btn-primary"
             download="Brienna_Halterman_Resume"
-            href="/documents/brienna_halterman_resume.pdf"
+            href="documents/brienna_halterman_resume.pdf"
             style={{ margin: '2% auto' }}
           >
             Download Resume

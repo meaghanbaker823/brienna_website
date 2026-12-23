@@ -136,7 +136,7 @@ export default function OnStage() {
         <h1 className="subsection_title">Downloadable Resume</h1>
         <img
           alt="Preview of Brienna Halterman's creative resume"
-          src="/documents/brienna_halterman_creative_resume_img.png"
+          src="documents/brienna_halterman_creative_resume_img.png"
           style={{
             borderRadius: '3%',
             display: 'block',
@@ -148,7 +148,7 @@ export default function OnStage() {
         <a
           className="btn-primary"
           download="Brienna_Halterman_Resume"
-          href="/documents/brienna_halterman_creative_resume.pdf"
+          href="documents/brienna_halterman_creative_resume.pdf"
           style={{ display: 'block', margin: '2% auto' }}
         >
           Download Resume

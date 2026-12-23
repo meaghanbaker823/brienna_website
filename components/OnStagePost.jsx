@@ -37,7 +37,7 @@ export default function OnStagePost({
             <h1>{name}</h1>
             <h4>Played: {role}</h4>
           </div>
-          <img alt={`A photo of the production of ${name}`} src={`/images/${title_img}`} />
+          <img alt={`A photo of the production of ${name}`} src={`images/${title_img}`} />
         </div>
         <div className="hidden" id={hiddenClassId}>
           <h6 className="hidden-text">
@@ -69,7 +69,7 @@ export default function OnStagePost({
             View more
           </button>
         </div>
-        <img alt={`A photo of the production of ${name}`} src={`/images/${title_img}`} />
+        <img alt={`A photo of the production of ${name}`} src={`images/${title_img}`} />
       </div>
     </motion.div>
   );

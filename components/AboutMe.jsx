@@ -30,7 +30,7 @@ export default function AboutMe({ alternate, img_src, paragraph }) {
         <img
           alt={alternate}
           className="about_me_item"
-          src={`/images/${img_src}`}
+          src={`images/${img_src}`}
           style={{ width: '45%' }}
         />
         <p

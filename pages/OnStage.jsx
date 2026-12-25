@@ -131,29 +131,44 @@ export default function OnStage() {
           title_img="IMG_0540.JPG"
         />
       </motion.section>
-
-      <section id="resume" style={{ padding: '1%' }}>
+      <div style={{ padding: '1%' }}>
         <h1 className="subsection_title">Downloadable Resume</h1>
-        <img
-          alt="Preview of Brienna Halterman's creative resume"
-          src="documents/brienna_halterman_creative_resume_img.png"
-          style={{
-            borderRadius: '3%',
-            display: 'block',
-            margin: '2% auto',
-            outline: 'solid 2px #24083d',
-            width: '75%',
-          }}
-        />
-        <a
-          className="btn-primary"
-          download="Brienna_Halterman_Resume"
-          href="documents/brienna_halterman_creative_resume.pdf"
-          style={{ display: 'block', margin: '2% auto' }}
-        >
-          Download Resume
-        </a>
-      </section>
+        <section id="resume" >
+          <img
+            alt="Brienna headshot one"
+            src="images/brienna_halterman_headshot1.JPG"
+          />
+          <img
+            alt="Preview of Brienna Halterman's creative resume"
+            src="documents/brienna_halterman_creative_resume_img.png"
+          />
+          <img
+            alt="Brienna headshot two"
+            src="images/brienna_halterman_headshot2.JPG"
+          />
+          <a
+            className="btn-primary"
+            download="Brienna_Halterman_Resume"
+            href="documents/brienna_halterman_creative_resume.pdf"
+          >
+            Download Resume
+          </a>
+          <a
+            className="btn-primary"
+            download="Brienna_Halterman_Resume"
+            href="documents/brienna_halterman_creative_resume.pdf"
+          >
+            Download Resume
+          </a>
+          <a
+            className="btn-primary"
+            download="Brienna_Halterman_Resume"
+            href="documents/brienna_halterman_creative_resume.pdf"
+          >
+            Download Resume
+          </a>
+        </section>
+      </div>
     </section>
   );
 }

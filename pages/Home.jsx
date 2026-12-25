@@ -18,7 +18,7 @@ export default function Home() {
             space. More text to fill the space. More text to fill the space. More text to fill the
             space. More text to fill the space. More text to fill the space.
           </p>
-          <img alt="Brienna" src="/images/IMG_0537.JPG" />
+          <img alt="Brienna" src="images/IMG_0537.JPG" />
           <p>Description for highlight image</p>
         </div>
 

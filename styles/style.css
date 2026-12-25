@@ -223,7 +223,7 @@ nav {
 	width: fit-content;
 	transform: scale(0.75);
 	transition: transform 0.2s ease;
-	outline: var(--darker) solid 4px;
+	outline: rgba(255, 255, 255, 0.1) solid 4px;
 	background: linear-gradient(45deg, var(--primary), var(--accent));
 }
 
@@ -255,6 +255,23 @@ nav {
 
 #resume{
 	scroll-margin-top: calc(125px + 2rem);
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	grid-template-rows: 3fr minmax(0, 1fr);
+	margin: 2% auto;
+}
+
+#resume img{
+	outline: solid 3px #24083d;
+	border-radius: 3%;
+	width: 90%;
+	justify-self: center;
+}
+
+#resume a {
+	width: 70%;
+	max-height: fit-content;
+	justify-self: center;
 }
 
 /*home page headshot and resume*/
@@ -263,7 +280,6 @@ nav {
 	grid-template-columns: 45vw 45vw;
 	grid-template-rows: auto auto;
 	gap: 2vw;
-	align-items: center;
 	margin: 2% auto;
 	justify-content: center;
 
@@ -271,6 +287,7 @@ nav {
 .home_pic_and_res a{
 	width: 100%; 
 	height: auto;
+	align-self: flex-end;
 	text-align: center;
 }
 .home_img{
@@ -379,7 +396,8 @@ nav {
 	width: 100%;
 }
 .stage_post{
-	display: flex;
+	display: grid;
+	grid-template-columns: 50% 50%;
 	margin-top: 2%;
 	margin-bottom: 2%;
 	transition: backdrop-filter 0.2s ease;
@@ -387,7 +405,7 @@ nav {
 }
 
 .stage_text{
-	width: 45%;
+	width: 95%;
 	display: flex;
 	flex-direction: column;
 	align-self: center;
@@ -421,11 +439,12 @@ nav {
 
 
 .stage_post img{
-	width: 45%;
-	align-self: center;
+	max-width: 95%;
+	align-self: center; 
+	justify-self: center;
 	border-radius: 6px;
 	outline: rgba(0, 0, 0, 0.40) solid 7px;
-	max-height: 700px;
+	max-height: 450px;
 	object-fit: contain;
 }
 

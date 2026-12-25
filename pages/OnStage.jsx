@@ -149,7 +149,7 @@ export default function OnStage() {
           <a
             className="btn-primary"
             download="Brienna_Halterman_Resume"
-            href="documents/brienna_halterman_creative_resume.pdf"
+            href="images/brienna_halterman_headshot1.JPG"
           >
             Download Resume
           </a>
@@ -163,7 +163,7 @@ export default function OnStage() {
           <a
             className="btn-primary"
             download="Brienna_Halterman_Resume"
-            href="documents/brienna_halterman_creative_resume.pdf"
+            href="images/brienna_halterman_headshot2.JPG"
           >
             Download Resume
           </a>
